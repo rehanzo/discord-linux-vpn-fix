@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "Discord UA for Helium",
+  "version": "1.0.0",
+  "description": "Send Windows Chrome browser headers to discord.com and its subdomains while keeping the current browser version.",
+  "permissions": ["declarativeNetRequestWithHostAccess"],
+  "host_permissions": ["https://*.discord.com/*"],
+  "background": { "service_worker": "worker.js" }
+}
